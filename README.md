@@ -158,4 +158,5 @@ java game.Game
 - Add sound effects  
 - Add animations  
 - Add difficulty levels  
-- Improve UI design
+- Improve UI design  
+- Add more mole types  
